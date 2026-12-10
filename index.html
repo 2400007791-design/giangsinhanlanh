@@ -56,9 +56,9 @@ body.scene-on h1,body.scene-on .subtitle,body.scene-on #hint{display:none!import
 <div id="sky"></div>
 <canvas id="scene"></canvas>
 <div id="giftHits"></div>
-<h1>CHÚC BÉ GIÁNG SINH VUI VẺ</h1>
+<h1>Mery Christmas </h1>
 <div class="subtitle">A little magic, made just for you ✨</div>
-<div id="hint">✦ Chạm vào hộp quà dưới gốc cây nhé bé ơi ✦</div>
+<div id="hint">✦ Chạm vào hộp quà nhá bé ơi ✦</div>
 <div id="overlay"><div id="sceneBox"></div><div id="love">YÊU BÉ ❤️</div></div>
 <div id="musicNote">♫ Chạm vào màn hình để bật nhạc</div>
 <button id="nextBtn">Chọn món quà tiếp theo ➜</button>
@@ -534,7 +534,7 @@ let cur=-1,stopFn=null,timers=[];
 function later(fn,ms){timers.push(setTimeout(fn,ms))}
 function showNext(){
  let rest=0;done.forEach((d,i)=>{if(!d&&i!==cur)rest++});
- nextBtn.textContent=rest<=0?'Quay về cây thông 🎄':'Chọn món quà tiếp theo ➜';
+ nextBtn.textContent=rest<=0?'Quay về 🎄':'Chọn món quà tiếp theo ➜';
  nextBtn.classList.add('show');
 }
 function openScene(g){
@@ -617,7 +617,7 @@ function sceneHeart(){
 }
 
 /* ================= QUA 2: loi chuc ================= */
-const GREETING='Chúc em ngày mới vui vẻ';
+const GREETING='Chúc em iu giáng sinh vui vẻ. Mãi bên anh mãi iu anh nha. Yêu em nhiều lắm';
 function sceneMessage(){
  const bg=document.createElement('div');bg.className='sceneLayer';box.appendChild(bg);
  const syms=['♥','✦','❀','♥','♥','✧'],cols=['#ff8fc7','#ffd1ea','#fff0b8','#9ee8ff','#ff5fa8'];
